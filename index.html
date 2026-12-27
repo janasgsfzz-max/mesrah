@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>مسراح: مكة من داخل البيت</title>
-<meta name="claude:search" content="موقع تفاعلي بالعربية يعرض فكرة حلقة من منصة مسراح: عاملتان منزليتان من الفلبين وإثيوبيا تجيبان عن الأسئلة نفسها في مكة. فيه صفحات للحلقة وبطاقات أسئلة تُقلّب وتُنسخ وتجربة عناوين وصور مصغرة. ألوانه بنفسجي وليموني.">
-<meta name="description" content="عاملتان منزليتان من الفلبين وإثيوبيا، ونفس الأسئلة عن مكة.">
+<meta name="claude:search" content="موقع تفاعلي بالعربية يعرض فكرة حلقة من منصة مسراح: عاملتان منزليتان من الفلبين وإثيوبيا تجيبان عن الأسئلة نفسها على طاولة واحدة وبراد شاهي، ضمن فئة براد في رمضان. فيه صفحات للحلقة وبطاقات أسئلة تُقلّب وتُنسخ وتجربة عناوين وصور مصغرة. ألوانه بنفسجي وليموني.">
+<meta name="description" content="عاملتان منزليتان من الفلبين وإثيوبيا على براد شاهي، ونفس الأسئلة عن مكة.">
 <meta property="og:title" content="مسراح: مكة من داخل البيت">
-<meta property="og:description" content="عاملتان منزليتان من الفلبين وإثيوبيا، ونفس الأسئلة عن مكة.">
+<meta property="og:description" content="عاملتان منزليتان من الفلبين وإثيوبيا على براد شاهي، ونفس الأسئلة عن مكة.">
 <link rel="icon" href="logo.webp">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
@@ -66,6 +66,13 @@ footer .co{justify-content:center;gap:26px}footer .m{width:120px!important}foote
 .leaf.a{right:0;transform-origin:right;border-top-right-radius:999px}.leaf.z{left:0;transform-origin:left;border-top-left-radius:999px}
 @keyframes op{from{transform:scaleX(1)}}
 .tag{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font:400 21px/1.2 Lalezar,sans-serif;padding:7px 18px 5px;border-radius:10px;white-space:nowrap}
+.doors{position:relative;align-self:end}.tag{left:auto;transform:none;right:12px}.door:nth-child(2) .tag{right:auto;left:12px}
+.kind{display:inline-flex;gap:10px;margin-bottom:14px;font-weight:700}.kind span{background:var(--ink);color:#fff;border-radius:10px;padding:5px 14px}
+.pot{display:block;overflow:visible}.pour{position:absolute;bottom:0;left:50%;translate:-50%;width:clamp(120px,36%,230px);border:0;background:none;padding:0;cursor:pointer}
+.brd{transform-origin:165px 150px}.stream{opacity:0}.steam{animation:st 3s ease-in-out infinite alternate}@keyframes st{from{opacity:.25}to{opacity:.9;transform:translateY(-7px)}}
+.tea{transform-origin:33px 170px}.go2 .brd{animation:tilt 1.5s ease-in-out}.go2 .stream{animation:fl 1.5s}.go2 .tea{animation:fill 1.5s}
+@keyframes tilt{30%,72%{transform:translate(-8px,-4px) rotate(-20deg)}}@keyframes fl{0%,28%,74%,to{opacity:0}34%,68%{opacity:1}}@keyframes fill{0%,30%{transform:scaleY(.12)}72%,to{transform:none}}
+@media(max-width:760px){.tag{font-size:17px;padding:6px 10px 4px;bottom:12px;right:6px}.door:nth-child(2) .tag{left:6px}}
 .ask{background:var(--ink);color:#fff;padding:20px max(5vw,18px)}
 .ask .in{display:flex;gap:14px 24px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .ask p{font:400 clamp(21px,3vw,29px)/1.45 Lalezar,sans-serif;flex:1 1 300px;min-height:2.9em;display:flex;align-items:center}
@@ -75,18 +82,19 @@ footer .co{justify-content:center;gap:26px}footer .m{width:120px!important}foote
 @media(max-width:760px){.hero .in{grid-template-columns:1fr}.hero .txt{padding-bottom:0}.hero .txt p{margin:10px 0 0}.hero .btn{display:none}.go{grid-template-columns:1fr}.go a{padding:26px 18px}}
 </style>
 <div class="hero band" style="padding-bottom:0"><div class="in">
-<div class="txt"><h1><span class="hl">مكة من داخل البيت</span></h1>
-<p>عاملتان منزليتان، واحدة من الفلبين وواحدة من إثيوبيا. مدينة واحدة، ونفس الأسئلة، وحكايتان مختلفتان.</p>
+<div class="txt"><div class="kind"><span>فئة براد</span><span>رمضان <bdi>1448</bdi></span></div><h1><span class="hl">مكة من داخل البيت</span></h1>
+<p>عاملتان منزليتان، من الفلبين ومن إثيوبيا، على طاولة واحدة وبينهما براد شاهي. نفس الأسئلة، وحكايتان مختلفتان.</p>
 <a class="btn" href="#questions">افتح الأسئلة</a></div>
 <div class="doors">
 <button class="door" id="d1" aria-label="سؤال جديد لضيفة الفلبين"><span class="arch"><img src="philippines.webp" alt="عاملة منزلية من الفلبين تبتسم بزي أزرق"><i class="leaf a"></i><i class="leaf z"></i></span><span class="tag">من الفلبين</span></button>
 <button class="door" id="d2" aria-label="سؤال جديد لضيفة إثيوبيا"><span class="arch"><img src="ethiopia.webp" alt="عاملة منزلية من إثيوبيا تبتسم بزي بيج وغطاء رأس"><i class="leaf a"></i><i class="leaf z"></i></span><span class="tag">من إثيوبيا</span></button>
+<button class="pour" id="pour" aria-label="صبّ سؤالاً آخر"><svg class="pot" viewBox="0 0 260 180" role="img" aria-label="براد شاهي وبيالة"><path class="steam" d="M26 112q-8-10 0-20t0-20M40 112q-8-10 0-20t0-20" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path class="stream" d="M36 104V160" stroke="#a63f16" stroke-width="5" stroke-linecap="round"/><g class="brd"><path d="M212 94q44-6 40 34-3 26-34 24" fill="none" stroke="#1f6463" stroke-width="11" stroke-linecap="round"/><path d="M114 144Q84 132 78 98L60 76l16-11q24 18 42 38z" fill="#fff"/><path d="M60 76l16-11 5 5-15 13z" fill="#1f6463"/><path d="M108 170Q88 104 128 80h74q40 24 20 90z" fill="#fff"/><path d="M190 80h12q40 24 20 90h-22q16-52-10-90z" fill="#d9d2e6"/><path d="M106 162h118l-2 10H108z" fill="#1f6463"/><path d="M122 82q43-40 86 0z" fill="#fff"/><path d="M118 78h94v8h-94z" fill="#1f6463"/><circle cx="165" cy="54" r="9" fill="#1f6463"/><g fill="#9A7ABF"><circle cx="150" cy="112" r="8"/><circle cx="164" cy="112" r="8"/><circle cx="153" cy="125" r="8"/><circle cx="167" cy="125" r="8"/><circle cx="157" cy="104" r="8"/></g><circle cx="158" cy="116" r="6" fill="#A9ED3E"/><path d="M168 132q14 14 26 4-12-12-26-4zM146 132q-14 14-24 4 10-12 24-4z" fill="#58a524"/></g><path d="M12 122q9 26 0 50h42q-9-24 0-50z" fill="#ffffffb3"/><path class="tea" d="M16 134q3 18-1 36h36q-4-18-1-36z" fill="#b4491b"/><path d="M4 172h58l-6 7H10z" fill="#fff"/></svg></button>
 </div></div></div>
-<div class="ask"><div class="in"><p id="say" aria-live="polite">انفتح باب الطيارة، وش أول شي حسّيتي فيه؟</p><button class="btn g" id="more">سؤال آخر</button></div></div>
+<div class="ask"><div class="in"><p id="say" aria-live="polite">انفتح باب الطيارة، وش أول شي حسّيتي فيه؟</p><button class="btn g" id="more">صبّ سؤالاً آخر</button></div></div>
 <div class="band"><div class="in"><h2>تعيش بيننا سنوات، ولم نسألها يوماً: كيف ترين مكة؟</h2>
 <p style="margin-top:16px;font-size:19px">نجلس مع ضيفتين تعرفان المدينة من مطابخها وبيوتها، لا من صورها. نسألهما بهدوء، ونترك الإجابة تأخذ وقتها.</p>
 <p class="sm" style="margin-top:18px">الصورتان مثال على الشكل المطلوب، وليستا للضيفتين.</p></div></div>
-<div class="go"><a class="li" href="#episode"><h3>الحلقة</h3><span>كيف تُبنى من الباب إلى السؤال الأخير</span></a><a class="bl" href="#questions"><h3>الأسئلة</h3><span><bdi>9</bdi> بطاقات بأسلوب حواري، مع المتابعة واللقطة</span></a><a class="pu" href="#reach"><h3>الانتشار</h3><span>العنوان والافتتاح والمقاطع القصيرة</span></a></div>
+<div class="go"><a class="li" href="#episode"><h3>الحلقة</h3><span>من أول بيالة إلى السؤال الأخير</span></a><a class="bl" href="#questions"><h3>الأسئلة</h3><span><bdi>10</bdi> بطاقات بأسلوب حواري، مع المتابعة واللقطة</span></a><a class="pu" href="#reach"><h3>الانتشار</h3><span>العنوان والافتتاح والمقاطع القصيرة</span></a></div>
 </section>
 
 <section class="page" id="p-episode">
@@ -100,19 +108,31 @@ footer .co{justify-content:center;gap:26px}footer .m{width:120px!important}foote
 .path b{font:400 25px/1.3 Lalezar,sans-serif}.path span{color:var(--l);font-weight:700}
 .path p{grid-column:2;display:none}.path [aria-expanded=true]{background:var(--l);color:var(--ink)}.path [aria-expanded=true] span{color:inherit}.path [aria-expanded=true] p{display:block}
 .list{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:22px 48px}.list b{display:block;font-size:19px}
-@media(max-width:760px){.two,.guests,.list{grid-template-columns:1fr}.guest{grid-template-columns:42% 1fr;gap:16px}.guest h3{font-size:28px}.path button{grid-template-columns:62px 1fr;padding:13px}}
+.tb{position:relative;max-width:1100px;margin:26px auto 0;aspect-ratio:2.35;overflow:hidden}
+.tb img{position:absolute;bottom:0;width:41%}.tb .r{right:5%}.tb .f{left:5%}.tb .pot{position:absolute;bottom:7%;left:50%;translate:-50%;width:27%}
+.tb::after{content:"";position:absolute;inset:auto 0 0;height:8%;background:var(--ink);border-radius:14px 14px 0 0}
+.guest{display:block;padding-block:30px}.guest div{padding:0}
+.when{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:24px}
+@media(max-width:760px){.when{grid-template-columns:1fr}.tb{aspect-ratio:1.7}.tb img{width:47%}.tb .r{right:-1%}.tb .f{left:-1%}.tb .pot{width:31%}}
+@media(max-width:760px){.two,.guests,.list{grid-template-columns:1fr}.guest h3{font-size:28px}.path button{grid-template-columns:62px 1fr;padding:13px}}
 </style>
-<div class="band pu"><div class="in two"><h1 style="font-size:clamp(38px,5.4vw,62px)"><span class="hl">نفس السؤال، إجابتان</span></h1>
-<p style="font-size:19px;font-weight:500">كل ضيفة تجيب وحدها دون أن تسمع الأخرى. في المونتاج نضع الإجابتين جنباً إلى جنب، ثم تلتقيان قرب نهاية الحلقة وتسمع كل واحدة ما قالته الثانية.</p></div></div>
+<div class="band pu" style="padding-bottom:0"><div class="in two"><h1 style="font-size:clamp(38px,5.4vw,62px)"><span class="hl">ضيفتان وبراد شاهي</span></h1>
+<p style="font-size:19px;font-weight:500">هذه حلقة من فئة «براد» في مسراح: ضيفتان على طاولة واحدة، وأمامهما براد شاهي. يُطرح السؤال مرة واحدة، فتجيب كل ضيفة بحكايتها، والثانية تسمع وتعلّق. ومع كل فصل بيالة جديدة.</p></div>
+<div class="tb"><img class="r" src="philippines.webp" alt="ضيفة الفلبين على الطاولة"><img class="f" src="ethiopia.webp" alt="ضيفة إثيوبيا على الطاولة"><svg class="pot" viewBox="0 0 260 180" role="img" aria-label="براد شاهي وبيالة"><path class="steam" d="M26 112q-8-10 0-20t0-20M40 112q-8-10 0-20t0-20" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path class="stream" d="M36 104V160" stroke="#a63f16" stroke-width="5" stroke-linecap="round"/><g class="brd"><path d="M212 94q44-6 40 34-3 26-34 24" fill="none" stroke="#1f6463" stroke-width="11" stroke-linecap="round"/><path d="M114 144Q84 132 78 98L60 76l16-11q24 18 42 38z" fill="#fff"/><path d="M60 76l16-11 5 5-15 13z" fill="#1f6463"/><path d="M108 170Q88 104 128 80h74q40 24 20 90z" fill="#fff"/><path d="M190 80h12q40 24 20 90h-22q16-52-10-90z" fill="#d9d2e6"/><path d="M106 162h118l-2 10H108z" fill="#1f6463"/><path d="M122 82q43-40 86 0z" fill="#fff"/><path d="M118 78h94v8h-94z" fill="#1f6463"/><circle cx="165" cy="54" r="9" fill="#1f6463"/><g fill="#9A7ABF"><circle cx="150" cy="112" r="8"/><circle cx="164" cy="112" r="8"/><circle cx="153" cy="125" r="8"/><circle cx="167" cy="125" r="8"/><circle cx="157" cy="104" r="8"/></g><circle cx="158" cy="116" r="6" fill="#A9ED3E"/><path d="M168 132q14 14 26 4-12-12-26-4zM146 132q-14 14-24 4 10-12 24-4z" fill="#58a524"/></g><path d="M12 122q9 26 0 50h42q-9-24 0-50z" fill="#ffffffb3"/><path class="tea" d="M16 134q3 18-1 36h36q-4-18-1-36z" fill="#b4491b"/><path d="M4 172h58l-6 7H10z" fill="#fff"/></svg></div></div>
 <div class="guests">
-<div class="guest li"><img src="philippines.webp" alt="ضيفة الفلبين"><div><h3>من الفلبين</h3><p>من جزر المطر إلى جبال مكة. نبحث عن الفرق بين بيت على البحر وبيت بين الجبال.</p></div></div>
-<div class="guest bl"><img src="ethiopia.webp" alt="ضيفة إثيوبيا"><div><h3>من إثيوبيا</h3><p>من بلد القهوة إلى بلد القهوة. نبدأ معها من فنجان: قهوتهم وقهوتنا.</p></div></div>
+<div class="guest li"><h3>من الفلبين</h3><p>من جزر المطر إلى جبال مكة. نبحث عن الفرق بين بيت على البحر وبيت بين الجبال.</p></div>
+<div class="guest bl"><h3>من إثيوبيا</h3><p>من بلد القهوة إلى براد الشاهي. نبدأ معها بسؤال خفيف: قهوة هناك أو شاهي هنا؟</p></div>
 </div>
 <div class="band dk"><div class="in"><h2>مسار الحلقة</h2><p style="margin-top:8px">المدة المقترحة <bdi>35</bdi> دقيقة، من الخفيف إلى العميق. اضغط على أي فصل.</p><ol class="path" id="path"></ol></div></div>
+<div class="band li"><div class="in"><h2>موعدنا رمضان</h2><p style="margin-top:8px;font-weight:500">في موسم العاملات، حين يكون الموضوع حاضراً في كل بيت. يبدأ رمضان <bdi>1448</bdi> حسب تقويم أم القرى في <bdi>8</bdi> فبراير <bdi>2027</bdi>، والجدول التالي مقترح.</p><div class="when">
+<div><h3>بداية يناير</h3>اختيار الضيفتين، ومكالمة تجريبية، والموافقات المكتوبة.</div>
+<div><h3>منتصف يناير</h3>التصوير قبل رمضان، لأن الشاهي على الطاولة، ولأن رمضان أكثر شهورهما انشغالاً.</div>
+<div><h3>أول فبراير</h3>مقطع تشويقي واحد: صبّة شاهي، ثم سؤال بلا إجابة.</div>
+<div><h3>رمضان</h3>الحلقة في الأسبوع الأول، وبقية المقاطع موزعة على الشهر.</div></div></div></div>
 <div class="band"><div class="in"><h2>قبل أن تدور الكاميرا</h2><ul class="list">
 <li><b>موافقة مكتوبة بلغتها</b>تعرف أين يُنشر المقطع، ويحق لها حذف أي إجابة قبل النشر.</li>
 <li><b>صاحب العمل خارج الموقع</b>وجوده يغيّر الإجابات، خصوصاً في السؤال الأخير.</li>
-<li><b>مترجمة تثق بها</b>أصدق الكلام يأتي بلغة الأم، والترجمة تظهر على الشاشة.</li>
+<li><b>عربية تكفي للسوالف</b>لغتاهما مختلفتان، والعربية هي ما يجمعهما على الطاولة. والمترجمة حاضرة للأسئلة العميقة.</li>
 <li><b>مكافأة ووقت راحة</b>يومها محسوب، ومشاركتها عمل يستحق أجراً.</li>
 <li><b>لباسها من اختيارها</b>تظهر كما تحب أن يراها أهلها، والزي ليس شرطاً.</li>
 <li><b>لا أسئلة عن الراتب أو الكفالة أمام الكاميرا</b>إن ظهرت شكوى حقيقية نوقف التصوير ونوجّهها للجهة المختصة.</li></ul></div></div>
@@ -130,16 +150,18 @@ footer .co{justify-content:center;gap:26px}footer .m{width:120px!important}foote
 .ctl{display:flex;gap:12px;align-items:center;justify-content:center;padding-bottom:44px}
 .dots{display:flex}.dots button{width:26px;height:44px;border:0;background:none;padding:0;cursor:pointer}
 .dots button::after{content:"";display:block;margin:auto;width:11px;height:11px;border-radius:9px;background:#24123f66;transition:.25s}.dots [aria-current]::after{background:var(--ink);height:28px}
-.rules{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:22px}
-@media(max-width:760px){.q dl{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.ctl .btn{padding:0 14px}.ctl{gap:4px}.dots button{width:19px}}
+.rules{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:22px}
+@media(max-width:760px){.q dl{grid-template-columns:1fr}.rules{grid-template-columns:1fr}.ctl .btn{padding:0 14px}.ctl{gap:4px}.dots button{width:17px}}
 </style>
-<div class="pu"><div class="band qh"><div class="in"><div><h1 style="font-size:clamp(36px,5vw,56px)"><span class="hl">أسئلة تفتح حكاية</span></h1><p style="margin-top:12px;font-weight:500">سبعة أسئلة رئيسية وسؤالان إضافيان، من الخفيف إلى العميق.</p></div><button class="btn" id="copy">نسخ كل الأسئلة</button></div></div>
+<div class="pu"><div class="band qh"><div class="in"><div><h1 style="font-size:clamp(36px,5vw,56px)"><span class="hl">أسئلة تفتح حكاية</span></h1><p style="margin-top:12px;font-weight:500">ثمانية أسئلة رئيسية وسؤالان إضافيان، من الخفيف إلى العميق.</p></div><button class="btn" id="copy">نسخ كل الأسئلة</button></div></div>
 <div class="deck" id="deck" tabindex="0" aria-label="بطاقات الأسئلة"></div>
 <div class="ctl"><button class="btn" id="prev">السابق</button><div class="dots" id="dots"></div><button class="btn" id="next">التالي</button></div></div>
 <div class="band"><div class="in"><h2>كيف يُدار الحوار</h2><div class="rules">
 <div><h3>ابدأ بمشهد</h3>«انفتح باب الطيارة» تُعيدها إلى اللحظة، و«كيف كان الاستقبال» تعطيك كلمة: زين.</div>
 <div><h3>سؤال واحد كل مرة</h3>اسأل، ثم اسكت. المتابعة تأتي من كلامها لا من الورقة.</div>
 <div><h3>عُد للكلمة الغريبة</h3>إذا قالت كلمة لافتة فأعدها عليها: «ليش قلتي كذا؟»</div>
+<div><h3>بدّل من تبدأ</h3>مرة هذه ومرة تلك، حتى لا تصير إجابة الثانية نسخة من الأولى.</div>
+<div><h3>اترك السالفة تمشي</h3>إذا ردّت إحداهما على الأخرى فلا تقاطع. هذه روح «براد».</div>
 <div><h3>لا تملأ الصمت</h3>خمس ثوانٍ بعد السؤال الأخير قد تكون أقوى لقطة في الحلقة.</div></div></div></div>
 </section>
 
@@ -149,6 +171,7 @@ footer .co{justify-content:center;gap:26px}footer .m{width:120px!important}foote
 .th{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:linear-gradient(90deg,var(--b) 50%,var(--l) 50%);container-type:inline-size}
 .th img{position:absolute;bottom:0;width:48%}.th .r{right:0}.th .f{left:0}
 .th b{position:absolute;inset-inline:0;bottom:3%;margin:auto;width:max-content;max-width:94%;background:var(--ink);color:var(--l);font:400 8cqw/1.25 Lalezar,sans-serif;padding:.08em .4em 0;border-radius:.2em;rotate:-2deg}
+.th .pot{position:absolute;bottom:17%;left:50%;translate:-50%;width:25%}
 .pop{animation:pop .4s}@keyframes pop{from{scale:.6}}
 .opt{display:grid;gap:8px}.opt button{font:500 17px/1.5 "IBM Plex Sans Arabic",sans-serif;color:var(--ink);text-align:start;background:#ffffff66;border:0;border-radius:12px;padding:12px 16px;cursor:pointer;min-height:48px}.opt [aria-pressed=true]{background:var(--ink);color:#fff}
 .beat{display:grid;grid-template-columns:2fr 3fr 3fr 2fr;margin-top:24px;border-radius:16px;overflow:hidden;color:var(--ink)}.beat div{padding:18px}.beat b{display:block;font:400 23px/1.3 Lalezar,sans-serif}
@@ -158,14 +181,14 @@ footer .co{justify-content:center;gap:26px}footer .m{width:120px!important}foote
 @media(max-width:760px){.beat{grid-template-columns:1fr}}@media(max-width:520px){.cl{grid-template-columns:1fr 1fr}.cl div{aspect-ratio:4/5}}
 </style>
 <div class="band pu"><div class="in"><h1 style="font-size:clamp(36px,5vw,56px)"><span class="hl">جرّب العنوان والصورة</span></h1>
-<div class="lab"><div class="th"><img class="r" src="philippines.webp" alt=""><img class="f" src="ethiopia.webp" alt=""><b id="tt"></b></div><div class="opt" id="opt"></div></div>
+<div class="lab"><div class="th"><img class="r" src="philippines.webp" alt=""><img class="f" src="ethiopia.webp" alt=""><svg class="pot" viewBox="0 0 260 180" role="img" aria-label="براد شاهي وبيالة"><path class="steam" d="M26 112q-8-10 0-20t0-20M40 112q-8-10 0-20t0-20" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><path class="stream" d="M36 104V160" stroke="#a63f16" stroke-width="5" stroke-linecap="round"/><g class="brd"><path d="M212 94q44-6 40 34-3 26-34 24" fill="none" stroke="#1f6463" stroke-width="11" stroke-linecap="round"/><path d="M114 144Q84 132 78 98L60 76l16-11q24 18 42 38z" fill="#fff"/><path d="M60 76l16-11 5 5-15 13z" fill="#1f6463"/><path d="M108 170Q88 104 128 80h74q40 24 20 90z" fill="#fff"/><path d="M190 80h12q40 24 20 90h-22q16-52-10-90z" fill="#d9d2e6"/><path d="M106 162h118l-2 10H108z" fill="#1f6463"/><path d="M122 82q43-40 86 0z" fill="#fff"/><path d="M118 78h94v8h-94z" fill="#1f6463"/><circle cx="165" cy="54" r="9" fill="#1f6463"/><g fill="#9A7ABF"><circle cx="150" cy="112" r="8"/><circle cx="164" cy="112" r="8"/><circle cx="153" cy="125" r="8"/><circle cx="167" cy="125" r="8"/><circle cx="157" cy="104" r="8"/></g><circle cx="158" cy="116" r="6" fill="#A9ED3E"/><path d="M168 132q14 14 26 4-12-12-26-4zM146 132q-14 14-24 4 10-12 24-4z" fill="#58a524"/></g><path d="M12 122q9 26 0 50h42q-9-24 0-50z" fill="#ffffffb3"/><path class="tea" d="M16 134q3 18-1 36h36q-4-18-1-36z" fill="#b4491b"/><path d="M4 172h58l-6 7H10z" fill="#fff"/></svg><b id="tt"></b></div><div class="opt" id="opt"></div></div>
 <p id="why" style="margin-top:18px;font-weight:500" aria-live="polite"></p></div></div>
 <div class="band dk"><div class="in"><h2>أول <bdi>30</bdi> ثانية</h2><p style="margin-top:8px">يقيس يوتيوب نسبة من بقي بعد أول <bdi>30</bdi> ثانية، ويربطها بمطابقة البداية للعنوان والصورة. <a href="https://support.google.com/youtube/answer/9314415">مساعدة يوتيوب</a></p>
-<div class="beat"><div class="li"><bdi>0-5</bdi> ثوانٍ<b>السؤال الأخير</b>«لو رجع فيك الزمن.. تعيدين الرحلة؟»</div><div class="bl"><bdi>5-13</bdi> ثانية<b>وجهان صامتان</b>شاشة منقسمة، بلا إجابة وبلا موسيقى.</div><div class="pu"><bdi>13-23</bdi> ثانية<b>ضحكة من المطبخ</b>لقطة خفيفة تكسر الثقل وتعد بالتنوع.</div><div class="li"><bdi>23-30</bdi> ثانية<b>الباب</b>«أهلاً في مسراح» ثم أول سؤال.</div></div></div></div>
+<div class="beat"><div class="li"><bdi>0-5</bdi> ثوانٍ<b>السؤال الأخير</b>«لو رجع فيك الزمن.. تعيدين الرحلة؟»</div><div class="bl"><bdi>5-13</bdi> ثانية<b>وجهان صامتان</b>كل واحدة تنظر إلى الأخرى والبراد بينهما، بلا إجابة.</div><div class="pu"><bdi>13-23</bdi> ثانية<b>ضحكة المدام</b>«وش يزعّل المدام؟» ثم ضحكة تكسر الثقل.</div><div class="li"><bdi>23-30</bdi> ثانية<b>أول صبّة</b>الشاهي ينزل في البيالة: «أهلاً في براد».</div></div></div></div>
 <div class="band"><div class="in"><h2>أربع أفكار ترفع الحلقة</h2><ul class="list">
-<li><b>الظرف المغلق</b>كل ضيفة تكتب إجابة سؤال واحد. تتبادلان الظرفين أمام الكاميرا وتقرأ كل واحدة إجابة الأخرى.</li>
+<li><b>الظرف المغلق</b>كل ضيفة تكتب إجابة سؤال واحد قبل الجلسة. تتبادلان الظرفين أمام الكاميرا وتقرأ كل واحدة إجابة الأخرى.</li>
 <li><b>شنطة أول يوم</b>شيء واحد جاءت به من بلدها وما زال معها. يفتح الحكاية أسرع من أي سؤال.</li>
-<li><b>طبق بلا اسم</b>كل واحدة تطبخ أكلة سعودية، وأم مكية تتذوق وهي لا تعرف من طبخ ماذا.</li>
+<li><b>طبق بلا اسم</b>قبل الجلسة تطبخ كل واحدة أكلة سعودية، وأم مكية تتذوق وهي لا تعرف من طبخ ماذا.</li>
 <li><b>رسالة إلى أول يوم</b>تسجّل رسالة صوتية لنفسها يوم الوصول. تصلح خاتمة ومقطعاً مستقلاً.</li></ul></div></div>
 <div class="band bl"><div class="in"><h2>حلقة واحدة، <bdi>6</bdi> مقاطع</h2><p style="margin-top:8px">كل مقطع يفتح سؤالاً، والحلقة تكمله.</p><div class="cl" id="cl"></div></div></div>
 </section>
@@ -181,7 +204,8 @@ const Q=[
 ['سؤال رئيسي','الوصول','ارجعي معي لأول يوم. انفتح باب الطيارة، وش أول شي حسّيتي فيه؟',['مين أول شخص استقبلك؟ وش قال لك؟','وش كنتي متخيلة عن السعودية وطلع غير؟'],'الشيء الذي جاءت به في شنطتها، بين يديها.'],
 ['سؤال رئيسي','السنين','كم سنة لك هنا؟ ومين كبر هناك وإنتي بعيدة؟',['كم كان عمر أصغر واحد في بيتكم يوم سافرتي؟ وكم صار؟','متى أول مرة حسّيتي إنك مو غريبة؟'],'صورة قديمة على جوالها، بإذنها.'],
 ['سؤال رئيسي','الجو','أول صيف لك في مكة، طلعتي من الباب الظهر.. وش قلتي بينك وبين نفسك؟',['وش أكثر شي تشتاقين له من جو ديرتك؟','وش حيلتك اليوم مع الحر؟'],'الباب يُفتح على ضوء الظهيرة.'],
-['سؤال رئيسي','المطبخ','لو قلت لك: أبغى أكلة سعودية من يدك، وش تطبخين لي؟ ومين علّمك؟',['وش الأكلة اللي من أول لقمة قلتي: هذي أكلتي؟','احكي لي عن أول طبخة خربت.'],'تُسأل وهي تطبخ، لا وهي جالسة.'],
+['سؤال رئيسي','المطبخ','لو قلت لك: أبغى أكلة سعودية من يدك، وش تطبخين لي؟ ومين علّمك؟',['وش الأكلة اللي من أول لقمة قلتي: هذي أكلتي؟','احكي لي عن أول طبخة خربت.','وش أول طبق تعلمتيه لسفرة رمضان؟'],'ننتقل من الطاولة إلى يديها وهي تطبخ.'],
+['سؤال رئيسي','المدام','كل بيت له زعل وله رضا. وش الشي اللي يزعّل المدام اللي تشتغلين عندها؟ وكيف تعرفين تراضينها؟',['كيف تعرفين إنها زعلت قبل ما تتكلم؟','وإذا إنتي اللي زعلتي، كيف تراضيك هي؟'],'نظرة بين الضيفتين وضحكة قبل الجواب. بلا أسماء ولا أسرار بيوت.'],
 ['سؤال رئيسي','مكة','لو أمك قالت لك الليلة: صفي لي مكة وأنا مغمضة عيوني.. وش تقولين لها؟',['وين المكان اللي ترتاحين فيه هنا؟','وش لاحظتي في أهل مكة وهم ما ينتبهون له؟'],'صوتها فوق مشاهد المدينة التي وصفتها.'],
 ['سؤال رئيسي','المناسك','ناس كثير تتمنى تشوف الكعبة مرة في عمرها. وإنتي، وش حكايتك معها؟',['اعتمرتي أو حجيتي؟ مين جا في بالك أول ما شفتيها؟','ولو باقي: وش أول دعوة مجهزتها؟'],'بلا موسيقى. نستأذنها في السؤال قبل التصوير.'],
 ['سؤال إضافي','وجهاً لوجه','اسألي اللي جنبك سؤال ما قد سألك إياه أحد هنا.',['وش الشي اللي ما يفهمه إلا اللي عاش بعيد عن أهله؟'],'المقدّم يخرج من الإطار ويتركهما.'],
@@ -198,20 +222,22 @@ $('prev').onclick=()=>to(cur-1);$('next').onclick=()=>to(cur+1);$('dots').onclic
 addEventListener('keydown',e=>{if(!$('p-questions').classList.contains('on'))return;if(e.key==='ArrowLeft'){e.preventDefault();to(cur+1)}if(e.key==='ArrowRight'){e.preventDefault();to(cur-1)}});
 $('copy').onclick=async()=>{const t=Q.map((q,i)=>`${i+1}. ${q[1]}\n${q[2]}\n${q[3].map(x=>'- '+x).join('\n')}\nاللقطة: ${q[4]}`).join('\n\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='تم النسخ'}catch{$('copy').textContent='تعذّر النسخ'}setTimeout(()=>$('copy').textContent='نسخ كل الأسئلة',2200)};
 
-const S=['انفتح باب الطيارة، وش أول شي حسّيتي فيه؟','لو أمك قالت: صفي لي مكة وأنا مغمضة عيوني.. وش تقولين؟','أبغى أكلة سعودية من يدك، وش تطبخين لي؟','أول صيف لك في مكة، وش قلتي بينك وبين نفسك؟','لو رجع فيك الزمن.. تعيدين الرحلة؟'];let s=0;
+const S=['انفتح باب الطيارة، وش أول شي حسّيتي فيه؟','لو أمك قالت: صفي لي مكة وأنا مغمضة عيوني.. وش تقولين؟','أبغى أكلة سعودية من يدك، وش تطبخين لي؟','وش الشي اللي يزعّل المدام؟ وكيف تعرفين تراضينها؟','لو رجع فيك الزمن.. تعيدين الرحلة؟'];let s=0;
 const say=d=>{s=(s+1)%S.length;$('say').textContent=S[s];if(!calm)$('say').animate([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'none'}],350);for(const x of ['d1','d2'])$(x).classList.toggle('on',!d||x===d)};
-$('more').onclick=()=>say();$('d1').onclick=()=>say('d1');$('d2').onclick=()=>say('d2');
+const po=$('pour');po.onanimationend=e=>e.animationName==='tilt'&&po.classList.remove('go2');
+const pour=d=>{po.classList.remove('go2');void po.offsetWidth;po.classList.add('go2');say(d)};
+$('more').onclick=po.onclick=()=>pour();$('d1').onclick=()=>pour('d1');$('d2').onclick=()=>pour('d2');
 
-const P=[['0','الافتتاح','السؤال الأخير بلا إجابة، ثم الباب يُفتح.'],['1','الوصول','الاسم، والمطار، وشنطة أول يوم، والسنين، وأول صيف.'],['11','المطبخ','كل ضيفة تطبخ أكلة سعودية. ضحك وخفة قبل العمق.'],['18','مكة','وصف المدينة للأم، والمكان المفضل، وحكاية المناسك.'],['27','اللقاء','تجلسان معاً لأول مرة وتسمع كل واحدة إجابات الأخرى.'],['32','الباب الأخير','«تعيدين الرحلة؟» وتظهر الإجابتان، ثم رسالة إلى أول يوم.']];
+const P=[['0','الافتتاح','السؤال الأخير بلا إجابة، ثم أول صبّة شاهي.'],['1','البيالة الأولى: الوصول','الاسم، والمطار، وشنطة أول يوم، والسنين، وأول صيف.'],['10','البيالة الثانية: البيت','الأكلات السعودية وسفرة رمضان، ثم المدام: وش يزعّلها وكيف ترضى. أخف فصل في الحلقة.'],['19','البيالة الثالثة: مكة','وصف المدينة للأم، والمكان المفضل، وحكاية المناسك.'],['27','وجهاً لوجه','كل واحدة تسأل الثانية، ثم تتبادلان الظرف المغلق.'],['31','آخر بيالة','«تعيدين الرحلة؟» وتظهر الإجابتان، ثم رسالة إلى أول يوم.']];
 $('path').innerHTML=P.map((p,i)=>`<li><button aria-expanded="${!i}"><span>د <bdi>${p[0]}</bdi></span><b>${p[1]}</b><p>${p[2]}</p></button></li>`).join('');
 $('path').onclick=e=>{const b=e.target.closest('button');if(b)b.setAttribute('aria-expanded',b.getAttribute('aria-expanded')!=='true')};
 
-const T=[['سألنا عاملتين في مكة: لو رجع فيكم الزمن، تجون؟','تعيدين الرحلة؟','الأنسب ليوتيوب: سؤال معلّق لا يُجاب إلا في آخر الحلقة.'],['مكة من داخل البيت: عاملتان ونفس الأسئلة','نفس السؤال','يثبّت اسم الصيغة ويصلح إذا تحولت إلى سلسلة، لكن فضوله أهدأ.'],['وصفت مكة لأمها في الفلبين.. اسمعوا وش قالت','صفي لي مكة','الأقوى عاطفياً، ويناسب الجمهور العربي خارج المملكة. لا يُستخدم إلا إذا كانت الإجابة قوية فعلاً.'],['فلبينية وإثيوبية تطبخان أكلاً سعودياً.. والحكم أم مكية','مين طبخ؟','الأخف والأنسب للمقاطع القصيرة. عيبه أنه يعد ببرنامج طبخ لا بحوار.']];
+const T=[['سألنا عاملتين في مكة: لو رجع فيكم الزمن، تجون؟','تعيدين الرحلة؟','الأنسب ليوتيوب: سؤال معلّق لا يُجاب إلا في آخر الحلقة.'],['مكة من داخل البيت: عاملتان ونفس الأسئلة','نفس السؤال','يثبّت اسم الصيغة ويصلح إذا تحولت إلى سلسلة، لكن فضوله أهدأ.'],['وصفت مكة لأمها في الفلبين.. اسمعوا وش قالت','صفي لي مكة','الأقوى عاطفياً، ويناسب الجمهور العربي خارج المملكة. لا يُستخدم إلا إذا كانت الإجابة قوية فعلاً.'],['فلبينية وإثيوبية تطبخان أكلاً سعودياً.. والحكم أم مكية','مين طبخ؟','خفيف ومناسب للمقاطع القصيرة. عيبه أنه يعد ببرنامج طبخ لا بحوار.'],['عاملتان على براد شاهي: كذا نراضي المدام','المدام زعلت','الأقرب لكل بيت في رمضان، والأسهل مشاركةً بين الناس. شرطه أن تبقى المزحة لطيفة وبلا أسماء.']];
 $('opt').innerHTML=T.map((t,i)=>`<button data-i="${i}">${t[0]}</button>`).join('');
 const pick=i=>{[...$('opt').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('tt').textContent=T[i][1];$('why').textContent=T[i][2];$('tt').classList.remove('pop');void $('tt').offsetWidth;$('tt').classList.add('pop')};pick(0);
 $('opt').onclick=e=>e.target.dataset.i&&pick(+e.target.dataset.i);
 
-$('cl').innerHTML=[['تعيدين الرحلة؟','الصمت فقط، والإجابة في الحلقة'],['أول لقمة','لحظة تذوق أول أكلة سعودية'],['صفي لي مكة','صوتها فوق مشاهد المدينة'],['أول صيف','ردّتا فعل على حر مكة'],['أول طبخة خربت','المقطع المضحك'],['رسالة لأول يوم','الخاتمة العاطفية']].map((c,i)=>`<div style="background:var(--${['ink','l','w','p','l','ink'][i]});color:${i%5?'var(--ink)':'#fff'}"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
+$('cl').innerHTML=[['تعيدين الرحلة؟','الصمت فقط، والإجابة في الحلقة'],['أول لقمة','لحظة تذوق أول أكلة سعودية'],['صفي لي مكة','صوتها فوق مشاهد المدينة'],['المدام زعلت','طريقتان مجرّبتان في المراضاة'],['أول طبخة خربت','المقطع المضحك'],['رسالة لأول يوم','الخاتمة العاطفية']].map((c,i)=>`<div style="background:var(--${['ink','l','w','p','l','ink'][i]});color:${i%5?'var(--ink)':'#fff'}"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
 
 const V=['home','episode','questions','reach'];
 const show=f=>{const h=location.hash.slice(1),v=V.includes(h)?h:'home';V.forEach(x=>$('p-'+x).classList.toggle('on',x===v));document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+v){a.setAttribute('aria-current','page');a.parentNode.scrollBy({left:a.getBoundingClientRect().left-a.parentNode.getBoundingClientRect().left-60})}else a.removeAttribute('aria-current')});if(f)scrollTo(0,0)};
